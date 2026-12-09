@@ -1,0 +1,47 @@
+PERSON Alex President of SDSU
+PERSON Bob The master of Calculus
+PERSON Caleb Studies electrical engineering
+PERSON Dee English professor at SDSU
+PERSON Ethan Automotive technician
+PERSON Fiona Loves organic chemistry
+PERSON Gaby Top SDSU scholar
+PERSON Hunter Trains in the armed forces
+PERSON Isaac Physics professor at SDSU
+PERSON Jasmine SDSU Librarian
+PERSON Kyle Works at the SDSU IT Department
+PERSON Lisa Studies human psychology
+PERSON Mateo Computer science teaching assistant
+PERSON Nathan Struggles with computer science
+PERSON Olivia Favors art over science
+PERSON Parker Earned his driver's license
+
+PERSON Alice Vice President of SDSU
+PERSON Brandon Master of history
+PERSON Cy Broke his leg during soccer practice
+PERSON David Fails Calculus class
+PERSON Eve Freshman at SDSU with undeclared major
+PERSON Faith Earns an Aztec Scholarship
+PERSON Greg Transfer student from UCSD
+PERSON Henry Addicted to video games
+PERSON Iris Purchased a new car
+PERSON Jose Lawn care technician at SDSU
+PERSON Karen Refuses to participate in class
+PERSON Larry Travels to Hawaii
+PERSON Mark Puts off working on his CS project
+PERSON Nora Studies environmental science
+
+FRIENDS Alex Bob
+FRIENDS Alex Caleb
+FRIENDS Alex Ethan
+FRIENDS Bob Caleb
+FRIENDS Bob Ethan
+FRIENDS Dee Fiona
+FRIENDS Dee Gaby
+FRIENDS Fiona Gaby
+FRIENDS Hunter Isaac
+FRIENDS Hunter Jasmine
+FRIENDS Jasmine Kyle
+FRIENDS Jasmine Lisa
+FRIENDS Kyle Mateo
+FRIENDS Mateo Nathan
+FRIENDS Nathan Olivia

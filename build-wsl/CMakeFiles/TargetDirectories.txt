@@ -1,0 +1,3 @@
+/mnt/c/Users/rames/CLionProjects/PA3_RockyHalder/build-wsl/CMakeFiles/network.dir
+/mnt/c/Users/rames/CLionProjects/PA3_RockyHalder/build-wsl/CMakeFiles/edit_cache.dir
+/mnt/c/Users/rames/CLionProjects/PA3_RockyHalder/build-wsl/CMakeFiles/rebuild_cache.dir
